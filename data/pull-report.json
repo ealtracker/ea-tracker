@@ -1,17 +1,17 @@
 {
- "pulledAt": "2026-12-10T15:03:07.395Z",
+ "pulledAt": "2026-12-11T05:58:40.808Z",
  "tables": [
   {
    "bracket": 47,
    "age": "U16",
    "rows": 128,
-   "bytes": 475377
+   "bytes": 475361
   },
   {
    "bracket": 47,
    "age": "U17",
    "rows": 128,
-   "bytes": 475342
+   "bytes": 475329
   },
   {
    "bracket": 47,
@@ -29,25 +29,25 @@
    "bracket": 47,
    "age": "U13",
    "rows": 128,
-   "bytes": 475630
+   "bytes": 475609
   },
   {
    "bracket": 47,
    "age": "U14",
    "rows": 128,
-   "bytes": 475569
+   "bytes": 475557
   },
   {
    "bracket": 47,
    "age": "U19",
    "rows": 128,
-   "bytes": 475366
+   "bytes": 475354
   },
   {
    "bracket": 47,
    "age": "U15",
    "rows": 128,
-   "bytes": 475360
+   "bytes": 475344
   },
   {
    "bracket": 51,
@@ -177,7 +177,7 @@
   }
  ],
  "matchesPerBracket": {
-  "47": 6239,
+  "47": 6153,
   "48": 3613,
   "51": 546
  }
