@@ -1,53 +1,53 @@
 {
- "pulledAt": "2026-12-12T14:37:35.447Z",
+ "pulledAt": "2026-12-13T06:24:50.532Z",
  "tables": [
   {
    "bracket": 47,
    "age": "U16",
    "rows": 128,
-   "bytes": 475361
+   "bytes": 475364
   },
   {
    "bracket": 47,
    "age": "U17",
    "rows": 128,
-   "bytes": 475329
+   "bytes": 475336
   },
   {
    "bracket": 47,
    "age": "U12",
    "rows": 70,
-   "bytes": 261026
+   "bytes": 261035
   },
   {
    "bracket": 47,
    "age": "U11",
    "rows": 63,
-   "bytes": 234429
+   "bytes": 234438
   },
   {
    "bracket": 47,
    "age": "U13",
    "rows": 128,
-   "bytes": 475611
+   "bytes": 475614
   },
   {
    "bracket": 47,
    "age": "U14",
    "rows": 128,
-   "bytes": 475559
+   "bytes": 475561
   },
   {
    "bracket": 47,
    "age": "U19",
    "rows": 128,
-   "bytes": 475354
+   "bytes": 475356
   },
   {
    "bracket": 47,
    "age": "U15",
    "rows": 128,
-   "bytes": 475344
+   "bytes": 475348
   },
   {
    "bracket": 51,
@@ -162,8 +162,8 @@
     "La Cantera",
     "ALBION SC Miami",
     "United Stars Academy",
-    "PSL Hurricanes",
     "Ignite Soccer Academy",
+    "PSL Hurricanes",
     "USA of Indiana"
    ],
    "divs": [
