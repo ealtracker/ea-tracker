@@ -1,17 +1,17 @@
 {
- "pulledAt": "2026-12-15T15:02:03.589Z",
+ "pulledAt": "2026-12-16T04:59:04.971Z",
  "tables": [
   {
    "bracket": 47,
    "age": "U16",
-   "rows": 128,
-   "bytes": 475364
+   "rows": 127,
+   "bytes": 471816
   },
   {
    "bracket": 47,
    "age": "U17",
-   "rows": 128,
-   "bytes": 475340
+   "rows": 127,
+   "bytes": 471789
   },
   {
    "bracket": 47,
@@ -28,26 +28,26 @@
   {
    "bracket": 47,
    "age": "U13",
-   "rows": 128,
-   "bytes": 475616
+   "rows": 127,
+   "bytes": 472068
   },
   {
    "bracket": 47,
    "age": "U14",
-   "rows": 128,
-   "bytes": 475570
+   "rows": 127,
+   "bytes": 472022
   },
   {
    "bracket": 47,
    "age": "U19",
-   "rows": 128,
-   "bytes": 475360
+   "rows": 127,
+   "bytes": 471812
   },
   {
    "bracket": 47,
    "age": "U15",
-   "rows": 128,
-   "bytes": 475354
+   "rows": 127,
+   "bytes": 471806
   },
   {
    "bracket": 51,
@@ -108,8 +108,8 @@
   {
    "bracket": 48,
    "age": "U16",
-   "rows": 38,
-   "bytes": 142523
+   "rows": 43,
+   "bytes": 162055
   },
   {
    "bracket": 48,
@@ -120,44 +120,44 @@
   {
    "bracket": 48,
    "age": "U12",
-   "rows": 39,
-   "bytes": 146037
+   "rows": 50,
+   "bytes": 186752
   },
   {
    "bracket": 48,
    "age": "U11",
-   "rows": 38,
-   "bytes": 142446
+   "rows": 47,
+   "bytes": 176067
   },
   {
    "bracket": 48,
    "age": "U13",
-   "rows": 49,
-   "bytes": 183351
+   "rows": 55,
+   "bytes": 206419
   },
   {
    "bracket": 48,
    "age": "U14",
-   "rows": 50,
-   "bytes": 186884
+   "rows": 58,
+   "bytes": 217010
   },
   {
    "bracket": 48,
    "age": "U19",
-   "rows": 38,
-   "bytes": 142505
+   "rows": 45,
+   "bytes": 169105
   },
   {
    "bracket": 48,
    "age": "U15",
-   "rows": 38,
-   "bytes": 142513
+   "rows": 44,
+   "bytes": 165545
   }
  ],
  "probe": [
   {
    "list_type": 63,
-   "rows": 128,
+   "rows": 127,
    "teams": [
     "La Cantera",
     "ALBION SC Miami",
@@ -177,8 +177,8 @@
   }
  ],
  "matchesPerBracket": {
-  "47": 6153,
-  "48": 3613,
+  "47": 6147,
+  "48": 3878,
   "51": 546
  }
 }
