@@ -1,5 +1,5 @@
 {
- "pulledAt": "2026-12-22T19:56:17.362Z",
+ "pulledAt": "2026-12-23T11:36:45.350Z",
  "tables": [
   {
    "bracket": 47,
@@ -17,7 +17,7 @@
    "bracket": 47,
    "age": "U12",
    "rows": 70,
-   "bytes": 261035
+   "bytes": 261039
   },
   {
    "bracket": 47,
